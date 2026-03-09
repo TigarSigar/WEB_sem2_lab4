@@ -1,11 +1,11 @@
-package com.example.lab_3
+package com.example.lab_4
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
 
 @SpringBootApplication
-open class Lab3Application
+class Lab4Application
 
 fun main(args: Array<String>) {
-    runApplication<Lab3Application>(*args)
+    runApplication<Lab4Application>(*args)
 }
